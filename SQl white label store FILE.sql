@@ -2,12 +2,12 @@ select * from customers;
 
 
 select name, salary
-from green_apple_db.employees;
+from white_label_store_db.employees;
 
 
 
 SELECT employee_name, salary
-FROM green_apple_db.employees;
+FROM white_label_store_db.employees;
 
 /*Find employees with salary greater than 30,000.*/
  select employee_name, salary
